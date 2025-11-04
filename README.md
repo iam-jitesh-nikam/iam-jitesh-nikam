@@ -49,7 +49,7 @@
 ---
 
 ## 📫 Let's Connect
-🌐 [LinkedIn](www.linkedin.com/in/jitesh-nikam)  
+🌐 [LinkedIn](https://linkedin.com/in/jitesh-nikam)  
 📧 [Email](mailto:nikamjitesh10@gmail.com)
 
 ---
